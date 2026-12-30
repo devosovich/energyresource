@@ -1,6 +1,6 @@
 @import "./fonts.css";
 
-:root{--void:#170309;--milk:#fdf1ee;--rose:#ff8fae;--berry:#c3134e;--sage:#bcd39a}
+:root{--void:#170309;--milk:#fdf1ee;--rose:#ff8fae;--berry:#c3134e}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--void);color:var(--milk);font:17px/1.75 Manrope,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,.statement,dt{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance}

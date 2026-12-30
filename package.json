@@ -6,7 +6,6 @@
     "node": ">=22.22.3"
   },
   "scripts": {
-    "ng": "ng",
     "dev": "vite",
     "start": "npm run dev",
     "build": "vite build",
@@ -20,7 +19,6 @@
     "@angular/common": "^22.0.0",
     "@angular/compiler": "^22.0.0",
     "@angular/core": "^22.0.0",
-    "@angular/forms": "^22.0.0",
     "@angular/platform-browser": "^22.0.0",
     "@angular/platform-server": "^22.0.0",
     "@angular/router": "^22.0.0",
@@ -32,7 +30,6 @@
     "@analogjs/vite-plugin-angular": "^2.7.5",
     "@analogjs/vitest-angular": "^2.7.5",
     "@angular/build": "^22.0.0",
-    "@angular/cli": "^22.0.0",
     "@angular/compiler-cli": "^22.0.0",
     "jsdom": "^22.0.0",
     "typescript": "~6.0.0",

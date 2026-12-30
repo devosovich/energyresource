@@ -8,10 +8,10 @@ The build turns all 34 pages into ready-made HTML.
 | Command | What it does |
 |---|---|
 | `npm install` | install dependencies (once) |
-| `npm start` | local site: http://localhost:5173/en/ |
+| `npm start` | local site: http://localhost:5180/en/ |
 | `npm test` | run the tests |
 | `npm run build` | build into `dist/analog/public` |
-| `npm run preview` | open the built site locally |
+| `npm run preview` | open the built site locally: http://localhost:4180/en/ |
 
 ## Where to change things
 

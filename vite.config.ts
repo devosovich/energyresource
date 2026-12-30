@@ -50,6 +50,9 @@ function seoFiles(): Plugin {
 }
 
 export default defineConfig({
+  // Not the default 5173, so it can run next to the BerryTrace landing.
+  server: { port: 5180 },
+  preview: { port: 4180 },
   build: { target: ['es2022'] },
   resolve: { mainFields: ['module'] },
   plugins: [
