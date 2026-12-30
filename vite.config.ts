@@ -1,4 +1,4 @@
-/// <reference types="vitest" />
+/// <reference types="vitest/config" />
 
 import { Plugin, defineConfig } from 'vite';
 import analog from '@analogjs/platform';
