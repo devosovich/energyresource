@@ -1,0 +1,5 @@
+.*
+README.txt
+wrangler.jsonc
+node_modules
+_site
