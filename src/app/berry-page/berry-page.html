@@ -1,0 +1,92 @@
+<header app-site-header class="at-pick"></header>
+<main>
+  <section class="pick">
+    <p class="eye">{{ t.pick }}</p>
+    <div app-berry-links photos></div>
+  </section>
+
+  <section class="hero" id="berry">
+    <picture>
+      <source media="(min-width:900px)" [attr.srcset]="photo + '-hero-d.webp'" />
+      <img [src]="photo + '-hero-m.webp'" [alt]="b.alts[0]" fetchpriority="high" />
+    </picture>
+    <div class="in">
+      <p class="eye">{{ t.tagline }}</p>
+      <h1>{{ b.title }}</h1>
+      <p class="sub">{{ b.subtitle }}</p>
+      <a class="btn" href="#order">{{ t.order }}</a>
+    </div>
+  </section>
+
+  <section class="about">
+    <p class="word" [style.background-image]="'url(' + photo + '-1.webp)'">{{ b.word }}</p>
+    <p class="eye">{{ t.about.label }}</p>
+    <p class="statement">@for (word of words; track $index) {{{ $first ? '' : ' ' }}<span>{{ word }}</span>}</p>
+  </section>
+
+  <section class="scene left ice">
+    <div class="bg"><img draggable="false" decoding="async" loading="lazy" [src]="photo + '-1.webp'" [alt]="b.alts[1]" /></div>
+    <div class="txt">
+      <p class="eye">{{ t.products.label }}</p>
+      <h2>{{ b.product }}</h2>
+      <p class="body">{{ t.products.text }}</p>
+    </div>
+  </section>
+
+  <section class="scene right">
+    <div class="bg"><img draggable="false" decoding="async" loading="lazy" [src]="photo + '-2.webp'" [alt]="b.alts[2]" /></div>
+    <div class="txt">
+      <p class="eye">{{ t.quality.label }}</p>
+      <h2>{{ t.quality.title }}</h2>
+      <p class="body">{{ b.quality }}</p>
+    </div>
+  </section>
+
+  <section class="scene clear partners">
+    <div class="bg"><img draggable="false" decoding="async" loading="lazy" [src]="photo + '-3.webp'" [alt]="b.alts[3]" /></div>
+    <div class="txt">
+      <p class="eye">{{ t.partners.label }}</p>
+      <h2>{{ t.partners.title }}</h2>
+      <dl>
+        <dt>{{ t.partners.buyers }}</dt>
+        <dd>{{ b.buyers }}</dd>
+        <dt>{{ t.partners.distributors }}</dt>
+        <dd>{{ t.partners.distributorsText }}</dd>
+        <dt>{{ t.partners.processors }}</dt>
+        <dd>{{ b.processors }}</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="order" class="scene order">
+    <div class="bg"><img draggable="false" decoding="async" loading="lazy" [src]="photo + '-4.webp'" [alt]="b.alts[4]" /></div>
+    <div class="txt">
+      <div>
+        <p class="eye">{{ t.contacts.label }}</p>
+        <h2>{{ b.order }}</h2>
+        <p class="body">{{ t.contacts.text }}</p>
+      </div>
+      <div class="mail" app-contacts></div>
+    </div>
+  </section>
+
+  <section class="pick-low">
+    <p class="eye">{{ t.pick }}</p>
+    <nav app-berry-links></nav>
+  </section>
+</main>
+
+<footer>
+  <b>{{ t.brand }}</b>
+  <p>© 2026 {{ site.company }} · UIC {{ site.uic }}</p>
+  <nav class="legal">
+    <a href="#privacy">{{ t.legal.privacy }}</a>
+    <a href="#terms">{{ t.legal.terms }}</a>
+    <button type="button" (click)="consent.view.set('settings')">{{ t.legal.cookies }}</button>
+  </nav>
+</footer>
+
+@if (consent.view()) {
+  <div class="cookie" role="region" [attr.aria-label]="t.cookies.title" app-cookie-banner></div>
+}
+<dialog class="doc" app-legal-dialog></dialog>

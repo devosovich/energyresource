@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bulgarie",
+  "privacy": [
+    [
+      "Responsable du traitement",
+      "{company}, UIC {uic}, adresse : {address}. E-mail : {email}."
+    ],
+    [
+      "Données traitées",
+      "Les données de votre e-mail (nom, société, coordonnées, demande). Les données serveur (adresse IP, navigateur, heure de visite). Avec votre consentement, les données d’usage via Google Analytics et Google Ads. Si vous appelez ou écrivez sur WhatsApp, nous traitons votre numéro et vos messages ; le service est fourni par WhatsApp Ireland Ltd."
+    ],
+    [
+      "Finalités et bases légales",
+      "Répondre aux demandes et conclure des contrats (art. 6, par. 1, b du RGPD) ; obligations comptables et fiscales (c) ; sécurité du site (f) ; mesure d’audience et publicité uniquement avec consentement (a)."
+    ],
+    [
+      "Destinataires et transferts hors EEE",
+      "Hébergeur et fournisseur de messagerie, Google Ireland Ltd (audience, publicité). Des données peuvent être transférées aux États-Unis au titre du EU-US Data Privacy Framework ou de clauses contractuelles types. Nous ne vendons pas vos données."
+    ],
+    [
+      "Durées de conservation",
+      "Correspondance sans contrat : 3 ans au plus. Pièces commerciales : durées légales. Cookies : voir ci-dessous."
+    ],
+    [
+      "Cookies et stockage local",
+      "Nécessaires : lang (langue), consent (votre choix, 12 mois). Audience : _ga, _ga_* (jusqu’à 2 ans). Publicité : _gcl_au (jusqu’à 90 jours) et cookies Google Ads. Vous pouvez modifier votre choix à tout moment dans la gestion des cookies."
+    ],
+    [
+      "Vos droits",
+      "Accès, rectification, effacement, limitation, portabilité, opposition et retrait du consentement. Écrivez à {email}. Vous pouvez saisir la Commission bulgare de protection des données (2 bd Prof. Tsvetan Lazarov, 1592 Sofia, kzld@cpdp.bg, www.cpdp.bg) ou l’autorité de votre pays."
+    ]
+  ],
+  "terms": [
+    [
+      "Le site",
+      "Le site appartient à {company}, UIC {uic}, adresse : {address}. En l’utilisant, vous acceptez ces conditions."
+    ],
+    [
+      "Informations sur les produits",
+      "Les informations et photos sont indicatives et ne constituent pas une offre ferme."
+    ],
+    [
+      "Commandes",
+      "Une demande par e-mail n’est pas un contrat. Le contrat est formé après confirmation écrite du prix, de la quantité, du conditionnement, du délai et de la livraison."
+    ],
+    [
+      "Livraison et réclamations",
+      "La livraison, le paiement, la chaîne du froid et les réclamations sont régis par le contrat. Contrôlez la marchandise et sa température à la réception."
+    ],
+    [
+      "Propriété intellectuelle",
+      "Les textes, le design et les contenus ne peuvent être copiés sans l’autorisation du titulaire des droits."
+    ],
+    [
+      "Responsabilité",
+      "Nous visons l’exactitude des informations sans garantir un fonctionnement ininterrompu. La responsabilité que la loi interdit de limiter n’est pas limitée."
+    ],
+    [
+      "Droit applicable",
+      "Droit de la République de Bulgarie et tribunaux bulgares compétents. Les droits impératifs des consommateurs sont préservés. Questions : {email}."
+    ]
+  ]
+}

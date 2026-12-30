@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bulharsko",
+  "privacy": [
+    [
+      "Správce údajů",
+      "{company}, UIC {uic}, adresa: {address}. E-mail: {email}."
+    ],
+    [
+      "Jaké údaje zpracováváme",
+      "Údaje z vašeho e-mailu (jméno, firma, kontakty, obsah poptávky). Serverové údaje (IP adresa, prohlížeč, čas návštěvy). S vaším souhlasem údaje o návštěvě přes Google Analytics a Google Ads. Pokud voláte nebo píšete přes WhatsApp, zpracováváme vaše číslo a zprávy; službu poskytuje WhatsApp Ireland Ltd."
+    ],
+    [
+      "Účely a právní základy",
+      "Odpověď na poptávku a uzavření smlouvy (čl. 6 odst. 1 písm. b GDPR); účetní a daňové povinnosti (písm. c); bezpečnost webu (písm. f); analytika a reklama jen se souhlasem (písm. a)."
+    ],
+    [
+      "Příjemci a předávání mimo EHP",
+      "Poskytovatelé hostingu a e-mailu, Google Ireland Ltd (analytika, reklama). Údaje mohou být předávány do USA podle EU-US Data Privacy Framework nebo standardních smluvních doložek. Vaše údaje neprodáváme."
+    ],
+    [
+      "Doba uchování",
+      "Korespondence bez uzavřené smlouvy: až 3 roky. Doklady k obchodům: po zákonnou dobu. Cookies: viz níže."
+    ],
+    [
+      "Cookies a místní úložiště",
+      "Nezbytné: lang (jazyk), consent (vaše volba, 12 měsíců). Analytika: _ga, _ga_* (až 2 roky). Reklama: _gcl_au (až 90 dní) a cookies Google Ads. Volbu lze změnit v „Nastavení cookies“."
+    ],
+    [
+      "Vaše práva",
+      "Přístup, oprava, výmaz, omezení, přenositelnost, námitka a odvolání souhlasu. Pište na {email}. Stížnost lze podat bulharské Komisi pro ochranu osobních údajů: bul. Prof. Tsvetan Lazarov 2, Sofia 1592, kzld@cpdp.bg, www.cpdp.bg, nebo úřadu ve vaší zemi."
+    ]
+  ],
+  "terms": [
+    [
+      "O webu",
+      "Web patří společnosti {company}, UIC {uic}, adresa: {address}. Jeho používáním přijímáte tyto podmínky."
+    ],
+    [
+      "Informace o produktech",
+      "Informace a fotografie jsou orientační a nejsou závaznou nabídkou."
+    ],
+    [
+      "Objednávky",
+      "Poptávka e-mailem není smlouvou. Smlouva je uzavřena po písemném potvrzení ceny, množství, balení, termínu a dopravy."
+    ],
+    [
+      "Dodání a reklamace",
+      "Dodání, platbu, chladicí řetězec a reklamace upravuje smlouva. Při převzetí zkontrolujte zboží a jeho teplotu."
+    ],
+    [
+      "Duševní vlastnictví",
+      "Texty, design a materiály nelze kopírovat bez souhlasu držitele práv."
+    ],
+    [
+      "Odpovědnost",
+      "Snažíme se o přesnost informací, ale nezaručujeme nepřetržitý provoz webu. Odpovědnost, kterou ze zákona nelze omezit, omezena není."
+    ],
+    [
+      "Rozhodné právo",
+      "Právo Bulharské republiky a příslušné bulharské soudy. Kogentní práva spotřebitelů zůstávají zachována. Dotazy: {email}."
+    ]
+  ]
+}

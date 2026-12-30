@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Supply across Europe",
+  "order": "Order",
+  "pick": "Our berries",
+  "about": {
+    "label": "Who we are"
+  },
+  "products": {
+    "label": "Products",
+    "text": "For processing and supply to suit your needs."
+  },
+  "quality": {
+    "label": "Quality",
+    "title": "Care for every batch"
+  },
+  "partners": {
+    "label": "Partnership",
+    "title": "Who we work with",
+    "buyers": "Buyers",
+    "distributors": "Distributors",
+    "distributorsText": "Packaging and volume to suit your channels.",
+    "processors": "Processors"
+  },
+  "contacts": {
+    "label": "Contacts",
+    "text": "Write or call us. Terms and delivery are discussed individually.",
+    "emailLabel": "Email for orders",
+    "write": "Write to us",
+    "copy": "Copy address",
+    "copied": "Address copied ✓",
+    "call": "Call us",
+    "whatsapp": "Message on WhatsApp",
+    "tip": "Include in your email",
+    "tips": [
+      "Packaging",
+      "Quantity",
+      "Delivery city"
+    ]
+  },
+  "cookies": {
+    "title": "We use cookies",
+    "text": "Necessary ones keep the site working. Analytics and advertising cookies are used only with your consent.",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "settings": "Settings",
+    "save": "Save choice",
+    "necessary": "Necessary",
+    "necessaryText": "Remember your language and cookie choice.",
+    "analytics": "Analytics",
+    "analyticsText": "Google Analytics: how visitors use the site.",
+    "marketing": "Advertising",
+    "marketingText": "Google Ads: ad measurement and personalisation."
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "cookies": "Cookie settings",
+    "close": "Close"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Raspberry",
+      "word": "Raspberry",
+      "title": "Frozen raspberries",
+      "subtitle": "Frozen raspberries across Europe.",
+      "about": "Energy Resource supplies frozen raspberries to businesses across Europe.",
+      "product": "Frozen raspberries",
+      "quality": "The berry is delicate, so we prepare every batch responsibly.",
+      "buyers": "Batches of frozen raspberries by agreement.",
+      "processors": "Frozen raspberries for your production.",
+      "order": "Order raspberries",
+      "seo": {
+        "title": "Frozen raspberries supplier in Europe | Energy Resource",
+        "description": "Frozen raspberries across Europe for buyers, distributors and food processors. Packaging and volume to suit your needs. Order by phone, WhatsApp or email."
+      },
+      "alts": [
+        "Frozen raspberries in a bowl",
+        "Frozen raspberries, close-up",
+        "Frozen raspberries, top view",
+        "Frozen raspberries, frost on the fruit",
+        "Frozen raspberries, layer of fruit from above"
+      ]
+    },
+    "cherry": {
+      "name": "Cherry",
+      "word": "Cherry",
+      "title": "Frozen cherries",
+      "subtitle": "Frozen cherries across Europe.",
+      "about": "Energy Resource supplies frozen cherries to businesses across Europe.",
+      "product": "Frozen cherries",
+      "quality": "The fruit is delicate, so we prepare every batch responsibly.",
+      "buyers": "Batches of frozen cherries by agreement.",
+      "processors": "Frozen cherries for your production.",
+      "order": "Order cherries",
+      "seo": {
+        "title": "Frozen cherries · Supply across Europe | Energy Resource",
+        "description": "Frozen cherries across Europe. Energy Resource supplies frozen cherries to businesses across Europe. Order by phone, WhatsApp or email."
+      },
+      "alts": [
+        "Frozen cherries in a bowl",
+        "Frozen cherries, close-up",
+        "Frozen cherries, top view",
+        "Frozen cherries, frost on the fruit",
+        "Frozen cherries, layer of fruit from above"
+      ]
+    },
+    "straw": {
+      "name": "Strawberry",
+      "word": "Strawberry",
+      "title": "Frozen strawberries",
+      "subtitle": "Frozen strawberries across Europe.",
+      "about": "Energy Resource supplies frozen strawberries to businesses across Europe.",
+      "product": "Frozen strawberries",
+      "quality": "The berry is delicate, so we prepare every batch responsibly.",
+      "buyers": "Batches of frozen strawberries by agreement.",
+      "processors": "Frozen strawberries for your production.",
+      "order": "Order strawberries",
+      "seo": {
+        "title": "Frozen strawberries · Supply across Europe | Energy Resource",
+        "description": "Frozen strawberries across Europe. Energy Resource supplies frozen strawberries to businesses across Europe. Order by phone, WhatsApp or email."
+      },
+      "alts": [
+        "Frozen strawberries in a bowl",
+        "Frozen strawberries, close-up",
+        "Frozen strawberries, top view",
+        "Frozen strawberries, frost on the fruit",
+        "Frozen strawberries, layer of fruit from above"
+      ]
+    }
+  }
+}

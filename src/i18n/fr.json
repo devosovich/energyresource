@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Livraison en Europe",
+  "order": "Commander",
+  "pick": "Nos fruits",
+  "about": {
+    "label": "Qui sommes-nous"
+  },
+  "products": {
+    "label": "Produits",
+    "text": "Pour la transformation et des livraisons adaptées à vos besoins."
+  },
+  "quality": {
+    "label": "Qualité",
+    "title": "Un soin pour chaque lot"
+  },
+  "partners": {
+    "label": "Partenariat",
+    "title": "Avec qui nous travaillons",
+    "buyers": "Acheteurs",
+    "distributors": "Distributeurs",
+    "distributorsText": "Conditionnement et volume adaptés à vos circuits.",
+    "processors": "Transformateurs"
+  },
+  "contacts": {
+    "label": "Contact",
+    "text": "Écrivez-nous ou appelez-nous. Les conditions et la livraison sont convenues au cas par cas.",
+    "emailLabel": "E-mail pour les commandes",
+    "write": "Écrivez-nous",
+    "copy": "Copier l’adresse",
+    "copied": "Adresse copiée ✓",
+    "call": "Appeler",
+    "whatsapp": "Écrire sur WhatsApp",
+    "tip": "À préciser dans l’e-mail",
+    "tips": [
+      "Conditionnement",
+      "Quantité",
+      "Ville de livraison"
+    ]
+  },
+  "cookies": {
+    "title": "Nous utilisons des cookies",
+    "text": "Les cookies nécessaires font fonctionner le site. L’analyse et la publicité exigent votre consentement.",
+    "accept": "Tout accepter",
+    "reject": "Tout refuser",
+    "settings": "Paramétrer",
+    "save": "Enregistrer",
+    "necessary": "Nécessaires",
+    "necessaryText": "Mémorisent la langue et votre choix sur les cookies.",
+    "analytics": "Mesure d’audience",
+    "analyticsText": "Google Analytics : utilisation du site par les visiteurs.",
+    "marketing": "Publicité",
+    "marketingText": "Google Ads : mesure et personnalisation des annonces."
+  },
+  "legal": {
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "cookies": "Gestion des cookies",
+    "close": "Fermer"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Framboises",
+      "word": "Framboises",
+      "title": "Framboises surgelées",
+      "subtitle": "Framboises surgelées dans toute l’Europe.",
+      "about": "Energy Resource fournit des framboises surgelées aux professionnels dans toute l’Europe.",
+      "product": "Framboises surgelées",
+      "quality": "La framboise est délicate. C’est pourquoi nous préparons chaque lot avec rigueur.",
+      "buyers": "Lots de framboises surgelées sur accord.",
+      "processors": "Des framboises surgelées pour votre production.",
+      "order": "Commandez des framboises",
+      "seo": {
+        "title": "Framboises surgelées en Europe | Energy Resource",
+        "description": "Framboises surgelées dans toute l’Europe pour acheteurs, distributeurs et transformateurs. Commande par téléphone, WhatsApp ou e-mail."
+      },
+      "alts": [
+        "Framboises surgelées dans un bol",
+        "Framboises surgelées, gros plan",
+        "Framboises surgelées, vue de dessus",
+        "Framboises surgelées, givre sur les fruits",
+        "Framboises surgelées, couche de fruits vue de dessus"
+      ]
+    },
+    "cherry": {
+      "name": "Cerises",
+      "word": "Cerises",
+      "title": "Cerises surgelées",
+      "subtitle": "Cerises surgelées dans toute l’Europe.",
+      "about": "Energy Resource fournit des cerises surgelées aux professionnels dans toute l’Europe.",
+      "product": "Cerises surgelées",
+      "quality": "La cerise est délicate. C’est pourquoi nous préparons chaque lot avec rigueur.",
+      "buyers": "Lots de cerises surgelées sur accord.",
+      "processors": "Des cerises surgelées pour votre production.",
+      "order": "Commandez des cerises",
+      "seo": {
+        "title": "Cerises surgelées · Livraison en Europe | Energy Resource",
+        "description": "Cerises surgelées dans toute l’Europe. Energy Resource fournit des cerises surgelées aux professionnels dans toute l’Europe. Commande par téléphone, WhatsApp ou e-mail."
+      },
+      "alts": [
+        "Cerises surgelées dans un bol",
+        "Cerises surgelées, gros plan",
+        "Cerises surgelées, vue de dessus",
+        "Cerises surgelées, givre sur les fruits",
+        "Cerises surgelées, couche de fruits vue de dessus"
+      ]
+    },
+    "straw": {
+      "name": "Fraises",
+      "word": "Fraises",
+      "title": "Fraises surgelées",
+      "subtitle": "Fraises surgelées dans toute l’Europe.",
+      "about": "Energy Resource fournit des fraises surgelées aux professionnels dans toute l’Europe.",
+      "product": "Fraises surgelées",
+      "quality": "La fraise est délicate. C’est pourquoi nous préparons chaque lot avec rigueur.",
+      "buyers": "Lots de fraises surgelées sur accord.",
+      "processors": "Des fraises surgelées pour votre production.",
+      "order": "Commandez des fraises",
+      "seo": {
+        "title": "Fraises surgelées · Livraison en Europe | Energy Resource",
+        "description": "Fraises surgelées dans toute l’Europe. Energy Resource fournit des fraises surgelées aux professionnels dans toute l’Europe. Commande par téléphone, WhatsApp ou e-mail."
+      },
+      "alts": [
+        "Fraises surgelées dans un bol",
+        "Fraises surgelées, gros plan",
+        "Fraises surgelées, vue de dessus",
+        "Fraises surgelées, givre sur les fruits",
+        "Fraises surgelées, couche de fruits vue de dessus"
+      ]
+    }
+  }
+}

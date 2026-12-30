@@ -1,6 +1,6 @@
 {
-  // Cloudflare: publishes this folder as a static site, no build step
+  // Cloudflare: publishes the pre-rendered site. Run `npm run build` first.
   "name": "energyresource",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./" }
+  "assets": { "directory": "./dist/analog/public" }
 }

@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bulgarije",
+  "privacy": [
+    [
+      "Verwerkingsverantwoordelijke",
+      "{company}, UIC {uic}, adres: {address}. E-mail: {email}."
+    ],
+    [
+      "Welke gegevens we verwerken",
+      "Gegevens uit uw e-mail (naam, bedrijf, contactgegevens, uw aanvraag). Servergegevens (IP-adres, browser, tijdstip van bezoek). Met uw toestemming gebruiksgegevens via Google Analytics en Google Ads. Als u belt of via WhatsApp schrijft, verwerken we uw nummer en berichten; de dienst wordt geleverd door WhatsApp Ireland Ltd."
+    ],
+    [
+      "Doelen en rechtsgronden",
+      "Aanvragen beantwoorden en overeenkomsten sluiten (art. 6 lid 1 b AVG); boekhoudkundige en fiscale plichten (c); beveiliging van de site (f); analyse en advertenties alleen met toestemming (a)."
+    ],
+    [
+      "Ontvangers en doorgifte buiten de EER",
+      "Hosting- en e-mailproviders, Google Ireland Ltd (analyse, advertenties). Gegevens kunnen naar de VS worden doorgegeven op basis van het EU-US Data Privacy Framework of standaardcontractbepalingen. Wij verkopen uw gegevens niet."
+    ],
+    [
+      "Bewaartermijnen",
+      "Correspondentie zonder overeenkomst: maximaal 3 jaar. Transactiedocumenten: zoals wettelijk vereist. Cookies: zie hieronder."
+    ],
+    [
+      "Cookies en lokale opslag",
+      "Noodzakelijk: lang (taal), consent (uw keuze, 12 maanden). Analyse: _ga, _ga_* (tot 2 jaar). Advertenties: _gcl_au (tot 90 dagen) en Google Ads-cookies. U kunt uw keuze altijd wijzigen via Cookie-instellingen."
+    ],
+    [
+      "Uw rechten",
+      "Inzage, rectificatie, wissing, beperking, overdraagbaarheid, bezwaar en intrekking van toestemming. Mail naar {email}. Een klacht kunt u indienen bij de Bulgaarse commissie voor gegevensbescherming (2 Prof. Tsvetan Lazarov Blvd., 1592 Sofia, kzld@cpdp.bg, www.cpdp.bg) of bij de autoriteit in uw land."
+    ]
+  ],
+  "terms": [
+    [
+      "Over de site",
+      "De site is van {company}, UIC {uic}, adres: {address}. Door de site te gebruiken aanvaardt u deze voorwaarden."
+    ],
+    [
+      "Productinformatie",
+      "Informatie en foto’s zijn indicatief en vormen geen bindend aanbod."
+    ],
+    [
+      "Bestellingen",
+      "Een aanvraag per e-mail is geen overeenkomst. Die komt tot stand na schriftelijke bevestiging van prijs, hoeveelheid, verpakking, termijn en levering."
+    ],
+    [
+      "Levering en klachten",
+      "Levering, betaling, koelketen en klachten worden in de overeenkomst geregeld. Controleer bij ontvangst de goederen en de temperatuur."
+    ],
+    [
+      "Intellectuele eigendom",
+      "Teksten, ontwerp en materialen mogen niet zonder toestemming van de rechthebbende worden gekopieerd."
+    ],
+    [
+      "Aansprakelijkheid",
+      "We streven naar juiste informatie, maar garanderen geen ononderbroken werking. Aansprakelijkheid die wettelijk niet te beperken is, wordt niet beperkt."
+    ],
+    [
+      "Toepasselijk recht",
+      "Bulgaars recht en de bevoegde Bulgaarse rechtbanken. Dwingende consumentenrechten blijven gelden. Vragen: {email}."
+    ]
+  ]
+}

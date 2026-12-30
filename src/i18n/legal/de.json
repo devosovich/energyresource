@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bulgarien",
+  "privacy": [
+    [
+      "Verantwortlicher",
+      "{company}, UIC {uic}, Anschrift: {address}. E-Mail: {email}."
+    ],
+    [
+      "Welche Daten wir verarbeiten",
+      "Angaben aus Ihrer E-Mail (Name, Firma, Kontaktdaten, Anfrage). Serverdaten (IP-Adresse, Browser, Zeitpunkt des Besuchs). Mit Ihrer Einwilligung Nutzungsdaten über Google Analytics und Google Ads. Wenn Sie anrufen oder per WhatsApp schreiben, verarbeiten wir Ihre Nummer und Nachrichten; den Dienst erbringt die WhatsApp Ireland Ltd."
+    ],
+    [
+      "Zwecke und Rechtsgrundlagen",
+      "Beantwortung von Anfragen und Vertragsschluss (Art. 6 Abs. 1 lit. b DSGVO); Buchführungs- und Steuerpflichten (lit. c); Sicherheit der Website (lit. f); Analyse und Werbung nur mit Einwilligung (lit. a)."
+    ],
+    [
+      "Empfänger und Übermittlung außerhalb des EWR",
+      "Hosting- und E-Mail-Anbieter, Google Ireland Ltd (Analyse, Werbung). Daten können auf Grundlage des EU-US Data Privacy Framework oder von Standardvertragsklauseln in die USA übermittelt werden. Wir verkaufen Ihre Daten nicht."
+    ],
+    [
+      "Speicherdauer",
+      "Korrespondenz ohne Vertragsschluss: bis zu 3 Jahre. Geschäftsunterlagen: gemäß den gesetzlichen Fristen. Cookies: siehe unten."
+    ],
+    [
+      "Cookies und lokaler Speicher",
+      "Notwendig: lang (Sprache), consent (Ihre Auswahl, 12 Monate). Analyse: _ga, _ga_* (bis 2 Jahre). Werbung: _gcl_au (bis 90 Tage) und Google-Ads-Cookies. Ihre Auswahl können Sie jederzeit in den Cookie-Einstellungen ändern."
+    ],
+    [
+      "Ihre Rechte",
+      "Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch und Widerruf der Einwilligung. Schreiben Sie an {email}. Beschwerden sind bei der bulgarischen Kommission für den Schutz personenbezogener Daten (2 Prof. Tsvetan Lazarov Blvd., 1592 Sofia, kzld@cpdp.bg, www.cpdp.bg) oder bei der Behörde Ihres Landes möglich."
+    ]
+  ],
+  "terms": [
+    [
+      "Über die Website",
+      "Die Website gehört {company}, UIC {uic}, Anschrift: {address}. Mit der Nutzung akzeptieren Sie diese Bedingungen."
+    ],
+    [
+      "Produktinformationen",
+      "Angaben und Fotos dienen der Information und sind kein verbindliches Angebot."
+    ],
+    [
+      "Bestellungen",
+      "Eine Anfrage per E-Mail ist kein Vertrag. Der Vertrag kommt zustande, wenn Preis, Menge, Verpackung, Termin und Lieferung schriftlich bestätigt sind."
+    ],
+    [
+      "Lieferung und Reklamationen",
+      "Lieferung, Zahlung, Kühlkette und Reklamationen regelt der Vertrag. Prüfen Sie bei Erhalt Ware und Temperatur."
+    ],
+    [
+      "Geistiges Eigentum",
+      "Texte, Design und Materialien dürfen ohne Erlaubnis des Rechteinhabers nicht kopiert werden."
+    ],
+    [
+      "Haftung",
+      "Wir bemühen uns um richtige Angaben, garantieren aber keinen unterbrechungsfreien Betrieb. Gesetzlich nicht beschränkbare Haftung bleibt unberührt."
+    ],
+    [
+      "Anwendbares Recht",
+      "Recht der Republik Bulgarien und die zuständigen bulgarischen Gerichte. Zwingende Verbraucherrechte bleiben unberührt. Fragen: {email}."
+    ]
+  ]
+}

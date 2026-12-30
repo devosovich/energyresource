@@ -5,5 +5,8 @@ Thumbs.db
 .claude/
 node_modules/
 *.log
-_site/
 .wrangler/
+.env*
+!.env.example
+/dist/
+/.angular/

@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bułgaria",
+  "privacy": [
+    [
+      "Administrator danych",
+      "{company}, UIC {uic}, adres: {address}. E-mail: {email}."
+    ],
+    [
+      "Jakie dane przetwarzamy",
+      "Dane z Twojej wiadomości (imię, firma, kontakt, treść zapytania). Dane serwera (adres IP, przeglądarka, czas wizyty). Za Twoją zgodą dane o korzystaniu ze strony przez Google Analytics i Google Ads. Gdy dzwonisz lub piszesz na WhatsApp, przetwarzamy Twój numer i wiadomości; usługę świadczy WhatsApp Ireland Ltd."
+    ],
+    [
+      "Cele i podstawy prawne",
+      "Odpowiedź na zapytanie i zawarcie umowy (art. 6 ust. 1 lit. b RODO); obowiązki księgowe i podatkowe (lit. c); bezpieczeństwo strony (lit. f); analityka i reklama tylko za zgodą (lit. a)."
+    ],
+    [
+      "Odbiorcy i przekazywanie poza EOG",
+      "Dostawcy hostingu i poczty, Google Ireland Ltd (analityka, reklama). Dane mogą być przekazywane do USA na podstawie EU-US Data Privacy Framework lub standardowych klauzul umownych. Nie sprzedajemy danych."
+    ],
+    [
+      "Okres przechowywania",
+      "Korespondencja bez zawarcia umowy: do 3 lat. Dokumenty transakcji: przez okres wymagany prawem. Cookie: jak niżej."
+    ],
+    [
+      "Cookie i pamięć lokalna",
+      "Niezbędne: lang (język), consent (Twój wybór, 12 miesięcy). Analityka: _ga, _ga_* (do 2 lat). Reklama: _gcl_au (do 90 dni) i cookie Google Ads. Wybór można zmienić w „Ustawieniach cookie”."
+    ],
+    [
+      "Twoje prawa",
+      "Dostęp, sprostowanie, usunięcie, ograniczenie, przenoszenie, sprzeciw i wycofanie zgody. Napisz na {email}. Skargę możesz złożyć do bułgarskiej Komisji Ochrony Danych Osobowych: bul. Prof. Tsvetan Lazarov 2, Sofia 1592, kzld@cpdp.bg, www.cpdp.bg, lub do organu w swoim kraju."
+    ]
+  ],
+  "terms": [
+    [
+      "O stronie",
+      "Strona należy do {company}, UIC {uic}, adres: {address}. Korzystając z niej, akceptujesz te warunki."
+    ],
+    [
+      "Informacje o produktach",
+      "Informacje i zdjęcia mają charakter informacyjny i nie stanowią wiążącej oferty."
+    ],
+    [
+      "Zamówienia",
+      "Zapytanie e-mailem nie jest umową. Umowa zostaje zawarta po pisemnym potwierdzeniu ceny, ilości, opakowania, terminu i dostawy."
+    ],
+    [
+      "Dostawa i reklamacje",
+      "Dostawę, płatność, łańcuch chłodniczy i reklamacje określa umowa. Przy odbiorze sprawdź towar i jego temperaturę."
+    ],
+    [
+      "Własność intelektualna",
+      "Tekstów, projektu i materiałów nie wolno kopiować bez zgody właściciela praw."
+    ],
+    [
+      "Odpowiedzialność",
+      "Dbamy o dokładność informacji, ale nie gwarantujemy nieprzerwanego działania strony. Odpowiedzialność, której prawo nie pozwala ograniczyć, nie jest ograniczana."
+    ],
+    [
+      "Prawo właściwe",
+      "Prawo Republiki Bułgarii i właściwe sądy bułgarskie. Bezwzględnie obowiązujące prawa konsumentów pozostają bez zmian. Pytania: {email}."
+    ]
+  ]
+}

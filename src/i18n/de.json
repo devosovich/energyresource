@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Lieferungen in Europa",
+  "order": "Bestellen",
+  "pick": "Unsere Früchte",
+  "about": {
+    "label": "Wer wir sind"
+  },
+  "products": {
+    "label": "Produkte",
+    "text": "Zur Verarbeitung und Lieferung nach Ihrem Bedarf."
+  },
+  "quality": {
+    "label": "Qualität",
+    "title": "Sorgfalt bei jeder Charge"
+  },
+  "partners": {
+    "label": "Partnerschaft",
+    "title": "Mit wem wir arbeiten",
+    "buyers": "Abnehmer",
+    "distributors": "Distributoren",
+    "distributorsText": "Verpackung und Menge passend zu Ihren Vertriebswegen.",
+    "processors": "Verarbeiter"
+  },
+  "contacts": {
+    "label": "Kontakt",
+    "text": "Schreiben Sie uns oder rufen Sie an. Konditionen und Lieferung stimmen wir individuell ab.",
+    "emailLabel": "E-Mail für Bestellungen",
+    "write": "Schreiben Sie uns",
+    "copy": "Adresse kopieren",
+    "copied": "Adresse kopiert ✓",
+    "call": "Anrufen",
+    "whatsapp": "Per WhatsApp schreiben",
+    "tip": "Bitte angeben",
+    "tips": [
+      "Verpackung",
+      "Menge",
+      "Lieferort"
+    ]
+  },
+  "cookies": {
+    "title": "Wir verwenden Cookies",
+    "text": "Notwendige halten die Website funktionsfähig. Analyse und Werbung aktivieren wir nur mit Ihrer Einwilligung.",
+    "accept": "Alle akzeptieren",
+    "reject": "Ablehnen",
+    "settings": "Einstellungen",
+    "save": "Auswahl speichern",
+    "necessary": "Notwendig",
+    "necessaryText": "Speichern Sprache und Ihre Cookie-Auswahl.",
+    "analytics": "Analyse",
+    "analyticsText": "Google Analytics: wie Besucher die Website nutzen.",
+    "marketing": "Werbung",
+    "marketingText": "Google Ads: Messung und Personalisierung von Werbung."
+  },
+  "legal": {
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "cookies": "Cookie-Einstellungen",
+    "close": "Schließen"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Himbeeren",
+      "word": "Himbeeren",
+      "title": "Tiefgekühlte Himbeeren",
+      "subtitle": "Tiefkühlhimbeeren für ganz Europa.",
+      "about": "Energy Resource beliefert Geschäftskunden in ganz Europa mit Tiefkühlhimbeeren.",
+      "product": "Tiefkühlhimbeeren",
+      "quality": "Die Himbeere ist empfindlich. Deshalb bereiten wir jede Charge verantwortungsvoll vor.",
+      "buyers": "Chargen tiefgekühlter Himbeeren nach Vereinbarung.",
+      "processors": "Tiefkühlhimbeeren für Ihre Produktion.",
+      "order": "Himbeeren bestellen",
+      "seo": {
+        "title": "Tiefkühlhimbeeren für Europa | Energy Resource",
+        "description": "Tiefgekühlte Himbeeren in ganz Europa für Abnehmer, Distributoren und Verarbeiter. Verpackung und Menge nach Bedarf. Bestellung per Telefon, WhatsApp oder E-Mail."
+      },
+      "alts": [
+        "Tiefgekühlte Himbeeren in einer Schale",
+        "Tiefgekühlte Himbeeren, Nahaufnahme",
+        "Tiefgekühlte Himbeeren, Ansicht von oben",
+        "Tiefgekühlte Himbeeren, Frost auf den Früchten",
+        "Tiefgekühlte Himbeeren, Schicht Früchte von oben"
+      ]
+    },
+    "cherry": {
+      "name": "Kirschen",
+      "word": "Kirschen",
+      "title": "Tiefgekühlte Kirschen",
+      "subtitle": "Tiefgekühlte Kirschen für ganz Europa.",
+      "about": "Energy Resource beliefert Geschäftskunden in ganz Europa mit tiefgekühlten Kirschen.",
+      "product": "Tiefgekühlte Kirschen",
+      "quality": "Die Kirsche ist empfindlich. Deshalb bereiten wir jede Charge verantwortungsvoll vor.",
+      "buyers": "Chargen tiefgekühlter Kirschen nach Vereinbarung.",
+      "processors": "Tiefgekühlte Kirschen für Ihre Produktion.",
+      "order": "Kirschen bestellen",
+      "seo": {
+        "title": "Tiefgekühlte Kirschen · Lieferungen in Europa | Energy Resource",
+        "description": "Tiefgekühlte Kirschen für ganz Europa. Energy Resource beliefert Geschäftskunden in ganz Europa mit tiefgekühlten Kirschen. Bestellung per Telefon, WhatsApp oder E-Mail."
+      },
+      "alts": [
+        "Tiefgekühlte Kirschen in einer Schale",
+        "Tiefgekühlte Kirschen, Nahaufnahme",
+        "Tiefgekühlte Kirschen, Ansicht von oben",
+        "Tiefgekühlte Kirschen, Frost auf den Früchten",
+        "Tiefgekühlte Kirschen, Schicht Früchte von oben"
+      ]
+    },
+    "straw": {
+      "name": "Erdbeeren",
+      "word": "Erdbeeren",
+      "title": "Tiefgekühlte Erdbeeren",
+      "subtitle": "Tiefkühlerdbeeren für ganz Europa.",
+      "about": "Energy Resource beliefert Geschäftskunden in ganz Europa mit Tiefkühlerdbeeren.",
+      "product": "Tiefgekühlte Erdbeeren",
+      "quality": "Die Erdbeere ist empfindlich. Deshalb bereiten wir jede Charge verantwortungsvoll vor.",
+      "buyers": "Chargen tiefgekühlter Erdbeeren nach Vereinbarung.",
+      "processors": "Tiefkühlerdbeeren für Ihre Produktion.",
+      "order": "Erdbeeren bestellen",
+      "seo": {
+        "title": "Tiefgekühlte Erdbeeren · Lieferungen in Europa | Energy Resource",
+        "description": "Tiefkühlerdbeeren für ganz Europa. Energy Resource beliefert Geschäftskunden in ganz Europa mit Tiefkühlerdbeeren. Bestellung per Telefon, WhatsApp oder E-Mail."
+      },
+      "alts": [
+        "Tiefgekühlte Erdbeeren in einer Schale",
+        "Tiefgekühlte Erdbeeren, Nahaufnahme",
+        "Tiefgekühlte Erdbeeren, Ansicht von oben",
+        "Tiefgekühlte Erdbeeren, Frost auf den Früchten",
+        "Tiefgekühlte Erdbeeren, Schicht Früchte von oben"
+      ]
+    }
+  }
+}

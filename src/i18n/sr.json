@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Isporuke po Evropi",
+  "order": "Naručite",
+  "pick": "Naše voće",
+  "about": {
+    "label": "Ko smo mi"
+  },
+  "products": {
+    "label": "Proizvodi",
+    "text": "Za preradu i isporuke prema vašim potrebama."
+  },
+  "quality": {
+    "label": "Kvalitet",
+    "title": "Pažnja za svaku partiju"
+  },
+  "partners": {
+    "label": "Partnerstvo",
+    "title": "Sa kim radimo",
+    "buyers": "Kupci",
+    "distributors": "Distributeri",
+    "distributorsText": "Pakovanje i količina prilagođeni vašim kanalima prodaje.",
+    "processors": "Prerađivači"
+  },
+  "contacts": {
+    "label": "Kontakt",
+    "text": "Pišite nam ili nas pozovite. Uslove i isporuku dogovaramo individualno.",
+    "emailLabel": "Imejl za porudžbine",
+    "write": "Pišite nam",
+    "copy": "Kopiraj adresu",
+    "copied": "Adresa je kopirana ✓",
+    "call": "Pozovite",
+    "whatsapp": "Pišite na WhatsApp",
+    "tip": "Navedite u poruci",
+    "tips": [
+      "Pakovanje",
+      "Količina",
+      "Grad isporuke"
+    ]
+  },
+  "cookies": {
+    "title": "Koristimo kolačiće",
+    "text": "Neophodni omogućavaju rad sajta. Analitički i reklamni se uključuju samo uz vaš pristanak.",
+    "accept": "Prihvati sve",
+    "reject": "Odbij",
+    "settings": "Podešavanja",
+    "save": "Sačuvaj izbor",
+    "necessary": "Neophodni",
+    "necessaryText": "Pamte jezik i vaš izbor o kolačićima.",
+    "analytics": "Analitika",
+    "analyticsText": "Google Analytics: kako posetioci koriste sajt.",
+    "marketing": "Oglašavanje",
+    "marketingText": "Google Ads: merenje i personalizacija oglasa."
+  },
+  "legal": {
+    "privacy": "Politika privatnosti",
+    "terms": "Uslovi korišćenja",
+    "cookies": "Podešavanja kolačića",
+    "close": "Zatvori"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Malina",
+      "word": "Maline",
+      "title": "Smrznute maline",
+      "subtitle": "Smrznute maline širom Evrope.",
+      "about": "Energy Resource isporučuje smrznute maline firmama širom Evrope.",
+      "product": "Smrznute maline",
+      "quality": "Malina je osetljiva. Zato odgovorno pripremamo svaku partiju.",
+      "buyers": "Partije smrznutih malina po dogovoru.",
+      "processors": "Smrznute maline za vašu proizvodnju.",
+      "order": "Naručite maline",
+      "seo": {
+        "title": "Smrznute maline za Evropu | Energy Resource",
+        "description": "Isporuke smrznutih malina širom Evrope za kupce, distributere i prerađivače. Poručivanje telefonom, preko WhatsApp-a ili imejlom."
+      },
+      "alts": [
+        "Smrznute maline u činiji",
+        "Smrznute maline, krupni plan",
+        "Smrznute maline, pogled odozgo",
+        "Smrznute maline, inje na plodovima",
+        "Smrznute maline, sloj plodova odozgo"
+      ]
+    },
+    "cherry": {
+      "name": "Višnja",
+      "word": "Višnje",
+      "title": "Smrznute višnje",
+      "subtitle": "Smrznute višnje širom Evrope.",
+      "about": "Energy Resource isporučuje smrznute višnje firmama širom Evrope.",
+      "product": "Smrznute višnje",
+      "quality": "Višnja je osetljiva. Zato odgovorno pripremamo svaku partiju.",
+      "buyers": "Partije smrznutih višanja po dogovoru.",
+      "processors": "Smrznute višnje za vašu proizvodnju.",
+      "order": "Naručite višnje",
+      "seo": {
+        "title": "Smrznute višnje · Isporuke po Evropi | Energy Resource",
+        "description": "Smrznute višnje širom Evrope. Energy Resource isporučuje smrznute višnje firmama širom Evrope. Poručivanje telefonom, preko WhatsApp-a ili imejlom."
+      },
+      "alts": [
+        "Smrznute višnje u činiji",
+        "Smrznute višnje, krupni plan",
+        "Smrznute višnje, pogled odozgo",
+        "Smrznute višnje, inje na plodovima",
+        "Smrznute višnje, sloj plodova odozgo"
+      ]
+    },
+    "straw": {
+      "name": "Jagoda",
+      "word": "Jagode",
+      "title": "Smrznute jagode",
+      "subtitle": "Smrznute jagode širom Evrope.",
+      "about": "Energy Resource isporučuje smrznute jagode firmama širom Evrope.",
+      "product": "Smrznute jagode",
+      "quality": "Jagoda je osetljiva. Zato odgovorno pripremamo svaku partiju.",
+      "buyers": "Partije smrznutih jagoda po dogovoru.",
+      "processors": "Smrznute jagode za vašu proizvodnju.",
+      "order": "Naručite jagode",
+      "seo": {
+        "title": "Smrznute jagode · Isporuke po Evropi | Energy Resource",
+        "description": "Smrznute jagode širom Evrope. Energy Resource isporučuje smrznute jagode firmama širom Evrope. Poručivanje telefonom, preko WhatsApp-a ili imejlom."
+      },
+      "alts": [
+        "Smrznute jagode u činiji",
+        "Smrznute jagode, krupni plan",
+        "Smrznute jagode, pogled odozgo",
+        "Smrznute jagode, inje na plodovima",
+        "Smrznute jagode, sloj plodova odozgo"
+      ]
+    }
+  }
+}

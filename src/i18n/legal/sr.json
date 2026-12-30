@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bugarska",
+  "privacy": [
+    [
+      "Rukovalac podacima",
+      "{company}, UIC {uic}, adresa: {address}. Imejl: {email}."
+    ],
+    [
+      "Koje podatke obrađujemo",
+      "Podatke iz vaše poruke (ime, firma, kontakt, sadržaj upita). Serverske podatke (IP adresa, pregledač, vreme posete). Uz vaš pristanak podatke o poseti preko Google Analytics i Google Ads. Ako zovete ili pišete preko WhatsApp-a, obrađujemo vaš broj i poruke; uslugu pruža WhatsApp Ireland Ltd."
+    ],
+    [
+      "Svrhe i pravni osnovi",
+      "Odgovor na upit i zaključenje ugovora (čl. 6 st. 1 t. b GDPR); računovodstvene i poreske obaveze (t. c); bezbednost sajta (t. f); analitika i oglašavanje samo uz pristanak (t. a)."
+    ],
+    [
+      "Primaoci i prenos van EEP",
+      "Pružaoci hostinga i imejla, Google Ireland Ltd (analitika, oglašavanje). Podaci se mogu prenositi u SAD na osnovu EU-US Data Privacy Framework ili standardnih ugovornih klauzula. Ne prodajemo vaše podatke."
+    ],
+    [
+      "Rokovi čuvanja",
+      "Prepiska bez ugovora: do 3 godine. Dokumentacija o poslovima: u zakonskim rokovima. Kolačići: kao u nastavku."
+    ],
+    [
+      "Kolačići i lokalno skladište",
+      "Neophodni: lang (jezik), consent (vaš izbor, 12 meseci). Analitika: _ga, _ga_* (do 2 godine). Oglašavanje: _gcl_au (do 90 dana) i kolačići Google Ads. Izbor možete promeniti u „Podešavanjima kolačića“."
+    ],
+    [
+      "Vaša prava",
+      "Pristup, ispravka, brisanje, ograničenje, prenosivost, prigovor i povlačenje pristanka. Pišite na {email}. Pritužbu možete podneti bugarskoj Komisiji za zaštitu ličnih podataka: bul. Prof. Tsvetan Lazarov 2, Sofija 1592, kzld@cpdp.bg, www.cpdp.bg, ili organu u vašoj zemlji."
+    ]
+  ],
+  "terms": [
+    [
+      "O sajtu",
+      "Sajt pripada {company}, UIC {uic}, adresa: {address}. Korišćenjem sajta prihvatate ove uslove."
+    ],
+    [
+      "Informacije o proizvodima",
+      "Informacije i fotografije su informativne i nisu obavezujuća ponuda."
+    ],
+    [
+      "Porudžbine",
+      "Upit imejlom nije ugovor. Ugovor je zaključen posle pisane potvrde cene, količine, pakovanja, roka i isporuke."
+    ],
+    [
+      "Isporuka i reklamacije",
+      "Isporuka, plaćanje, hladni lanac i reklamacije uređuju se ugovorom. Pri prijemu proverite robu i temperaturu."
+    ],
+    [
+      "Intelektualna svojina",
+      "Tekstovi, dizajn i materijali ne smeju se kopirati bez dozvole nosioca prava."
+    ],
+    [
+      "Odgovornost",
+      "Trudimo se da informacije budu tačne, ali ne garantujemo neprekidan rad sajta. Odgovornost koja se po zakonu ne može ograničiti nije ograničena."
+    ],
+    [
+      "Merodavno pravo",
+      "Pravo Republike Bugarske i nadležni bugarski sudovi. Prinudna prava potrošača ostaju na snazi. Pitanja: {email}."
+    ]
+  ]
+}

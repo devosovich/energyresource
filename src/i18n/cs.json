@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Dodávky po Evropě",
+  "order": "Objednat",
+  "pick": "Naše ovoce",
+  "about": {
+    "label": "Kdo jsme"
+  },
+  "products": {
+    "label": "Produkty",
+    "text": "Ke zpracování a dodávkám podle vašich potřeb."
+  },
+  "quality": {
+    "label": "Kvalita",
+    "title": "Péče o každou šarži"
+  },
+  "partners": {
+    "label": "Partnerství",
+    "title": "S kým spolupracujeme",
+    "buyers": "Odběratelé",
+    "distributors": "Distributoři",
+    "distributorsText": "Balení a objem podle vašich prodejních kanálů.",
+    "processors": "Zpracovatelé"
+  },
+  "contacts": {
+    "label": "Kontakty",
+    "text": "Napište nebo zavolejte. Podmínky a dopravu domlouváme individuálně.",
+    "emailLabel": "E-mail pro objednávky",
+    "write": "Napište nám",
+    "copy": "Kopírovat adresu",
+    "copied": "Adresa zkopírována ✓",
+    "call": "Zavolat",
+    "whatsapp": "Napsat na WhatsApp",
+    "tip": "Uveďte v e-mailu",
+    "tips": [
+      "Balení",
+      "Množství",
+      "Město dodání"
+    ]
+  },
+  "cookies": {
+    "title": "Používáme cookies",
+    "text": "Nezbytné zajišťují fungování webu. Analytické a reklamní zapínáme jen s vaším souhlasem.",
+    "accept": "Přijmout vše",
+    "reject": "Odmítnout",
+    "settings": "Nastavení",
+    "save": "Uložit výběr",
+    "necessary": "Nezbytné",
+    "necessaryText": "Pamatují si jazyk a vaši volbu ohledně cookies.",
+    "analytics": "Analytika",
+    "analyticsText": "Google Analytics: jak návštěvníci web používají.",
+    "marketing": "Reklama",
+    "marketingText": "Google Ads: měření a personalizace reklam."
+  },
+  "legal": {
+    "privacy": "Zásady ochrany osobních údajů",
+    "terms": "Podmínky používání",
+    "cookies": "Nastavení cookies",
+    "close": "Zavřít"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Maliny",
+      "word": "Maliny",
+      "title": "Mražené maliny",
+      "subtitle": "Mražené maliny po celé Evropě.",
+      "about": "Energy Resource dodává mražené maliny firmám po celé Evropě.",
+      "product": "Mražené maliny",
+      "quality": "Malina je křehká. Proto každou šarži připravujeme zodpovědně.",
+      "buyers": "Šarže mražených malin po dohodě.",
+      "processors": "Mražené maliny pro vaši výrobu.",
+      "order": "Objednejte maliny",
+      "seo": {
+        "title": "Mražené maliny pro Evropu | Energy Resource",
+        "description": "Dodávky mražených malin po celé Evropě pro odběratele, distributory a zpracovatele. Balení a objem podle vašich potřeb. Objednávky telefonicky, přes WhatsApp nebo e-mailem."
+      },
+      "alts": [
+        "Mražené maliny v misce",
+        "Mražené maliny, detail",
+        "Mražené maliny, pohled shora",
+        "Mražené maliny, námraza na plodech",
+        "Mražené maliny, vrstva plodů shora"
+      ]
+    },
+    "cherry": {
+      "name": "Višně",
+      "word": "Višně",
+      "title": "Mražené višně",
+      "subtitle": "Mražené višně po celé Evropě.",
+      "about": "Energy Resource dodává mražené višně firmám po celé Evropě.",
+      "product": "Mražené višně",
+      "quality": "Višeň je křehká. Proto každou šarži připravujeme zodpovědně.",
+      "buyers": "Šarže mražených višní po dohodě.",
+      "processors": "Mražené višně pro vaši výrobu.",
+      "order": "Objednejte višně",
+      "seo": {
+        "title": "Mražené višně · Dodávky po Evropě | Energy Resource",
+        "description": "Mražené višně po celé Evropě. Energy Resource dodává mražené višně firmám po celé Evropě. Objednávky telefonicky, přes WhatsApp nebo e-mailem."
+      },
+      "alts": [
+        "Mražené višně v misce",
+        "Mražené višně, detail",
+        "Mražené višně, pohled shora",
+        "Mražené višně, námraza na plodech",
+        "Mražené višně, vrstva plodů shora"
+      ]
+    },
+    "straw": {
+      "name": "Jahody",
+      "word": "Jahody",
+      "title": "Mražené jahody",
+      "subtitle": "Mražené jahody po celé Evropě.",
+      "about": "Energy Resource dodává mražené jahody firmám po celé Evropě.",
+      "product": "Mražené jahody",
+      "quality": "Jahoda je křehká. Proto každou šarži připravujeme zodpovědně.",
+      "buyers": "Šarže mražených jahod po dohodě.",
+      "processors": "Mražené jahody pro vaši výrobu.",
+      "order": "Objednejte jahody",
+      "seo": {
+        "title": "Mražené jahody · Dodávky po Evropě | Energy Resource",
+        "description": "Mražené jahody po celé Evropě. Energy Resource dodává mražené jahody firmám po celé Evropě. Objednávky telefonicky, přes WhatsApp nebo e-mailem."
+      },
+      "alts": [
+        "Mražené jahody v misce",
+        "Mražené jahody, detail",
+        "Mražené jahody, pohled shora",
+        "Mražené jahody, námraza na plodech",
+        "Mražené jahody, vrstva plodů shora"
+      ]
+    }
+  }
+}

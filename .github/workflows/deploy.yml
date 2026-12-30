@@ -1,8 +1,7 @@
 name: Deploy to GitHub Pages
 
+# The live site is published by Cloudflare. This is a manual backup: Actions → Run workflow.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -10,7 +9,6 @@ permissions:
   pages: write
   id-token: write
 
-# a newer push replaces an older deploy that is still waiting
 concurrency:
   group: deploy-site
   cancel-in-progress: true
@@ -24,22 +22,15 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-
-      - name: Check scripts
-        run: |
-          node --check app.js
-          node --check legal.js
-
-      # publish only the site itself, without service files
-      - name: Collect site files
-        run: |
-          mkdir _site
-          git ls-files -z -- . ':!:.*' ':!:README.txt' ':!:wrangler.jsonc' | xargs -0 cp --parents -t _site
-          test -f _site/index.html
-
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: _site
-
+          path: dist/analog/public
       - id: deployment
         uses: actions/deploy-pages@v5

@@ -1,0 +1,63 @@
+{
+  "address": "19 27-mi Yuli Str., floor 2, apt. 4, Odesos district, 9000 Varna, Bulgaria",
+  "privacy": [
+    [
+      "Data controller",
+      "{company}, UIC {uic}, address: {address}. Email: {email}."
+    ],
+    [
+      "Data we process",
+      "What you send us by email (name, company, contacts, your request). Server data (IP address, browser, time of visit). With your consent, usage data through Google Analytics and Google Ads. If you call us or write on WhatsApp, we process your number and messages; the service is provided by WhatsApp Ireland Ltd."
+    ],
+    [
+      "Purposes and legal bases",
+      "Answering enquiries and entering into contracts (Art. 6(1)(b) GDPR); accounting and tax duties (Art. 6(1)(c)); site security (Art. 6(1)(f)); analytics and advertising only with consent (Art. 6(1)(a))."
+    ],
+    [
+      "Recipients and transfers outside the EEA",
+      "Hosting and email providers, Google Ireland Ltd (analytics, advertising). Data may be transferred to the USA under the EU-US Data Privacy Framework or standard contractual clauses. We do not sell your data."
+    ],
+    [
+      "Retention",
+      "Correspondence that leads to no contract: up to 3 years. Transaction records: as required by law. Cookies: as listed below."
+    ],
+    [
+      "Cookies and local storage",
+      "Necessary: lang (language), consent (your choice, 12 months). Analytics: _ga, _ga_* (up to 2 years). Advertising: _gcl_au (up to 90 days) and Google Ads cookies. You can change your choice any time in Cookie settings."
+    ],
+    [
+      "Your rights",
+      "Access, rectification, erasure, restriction, portability, objection and withdrawal of consent. Write to {email}. You may complain to the Bulgarian Commission for Personal Data Protection: 2 Prof. Tsvetan Lazarov Blvd., Sofia 1592, kzld@cpdp.bg, www.cpdp.bg, or to the authority in your country."
+    ]
+  ],
+  "terms": [
+    [
+      "About the site",
+      "The site belongs to {company}, UIC {uic}, address: {address}. By using it you accept these terms."
+    ],
+    [
+      "Product information",
+      "Information and photos are for guidance and are not a binding offer."
+    ],
+    [
+      "Orders",
+      "An email enquiry is not a contract. A contract is formed once price, quantity, packaging, timing and delivery are confirmed in writing."
+    ],
+    [
+      "Delivery and claims",
+      "Delivery, payment, the cold chain and claims are governed by the contract. Check the goods and their temperature on receipt."
+    ],
+    [
+      "Intellectual property",
+      "Texts, design and materials may not be copied without the rights holder’s permission."
+    ],
+    [
+      "Liability",
+      "We aim to keep information accurate but do not guarantee uninterrupted operation. Liability that cannot be limited by law is not limited."
+    ],
+    [
+      "Governing law",
+      "Law of the Republic of Bulgaria and the competent Bulgarian courts. Mandatory consumer rights are unaffected. Questions: {email}."
+    ]
+  ]
+}

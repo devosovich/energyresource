@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Dostawy w Europie",
+  "order": "Zamów",
+  "pick": "Nasze owoce",
+  "about": {
+    "label": "Kim jesteśmy"
+  },
+  "products": {
+    "label": "Produkty",
+    "text": "Do przetwórstwa i dostaw zgodnie z Twoimi potrzebami."
+  },
+  "quality": {
+    "label": "Jakość",
+    "title": "Dbamy o każdą partię"
+  },
+  "partners": {
+    "label": "Współpraca",
+    "title": "Z kim pracujemy",
+    "buyers": "Odbiorcy",
+    "distributors": "Dystrybutorzy",
+    "distributorsText": "Opakowania i ilości dopasowane do Twoich kanałów.",
+    "processors": "Przetwórcy"
+  },
+  "contacts": {
+    "label": "Kontakt",
+    "text": "Napisz lub zadzwoń. Warunki i dostawę ustalamy indywidualnie.",
+    "emailLabel": "E-mail do zamówień",
+    "write": "Napisz do nas",
+    "copy": "Kopiuj adres",
+    "copied": "Adres skopiowany ✓",
+    "call": "Zadzwoń",
+    "whatsapp": "Napisz na WhatsApp",
+    "tip": "Podaj w wiadomości",
+    "tips": [
+      "Opakowanie",
+      "Ilość",
+      "Miasto dostawy"
+    ]
+  },
+  "cookies": {
+    "title": "Używamy plików cookie",
+    "text": "Niezbędne zapewniają działanie strony. Analityczne i reklamowe włączamy tylko za Twoją zgodą.",
+    "accept": "Akceptuj wszystkie",
+    "reject": "Odrzuć",
+    "settings": "Ustawienia",
+    "save": "Zapisz wybór",
+    "necessary": "Niezbędne",
+    "necessaryText": "Zapamiętują język i Twój wybór dotyczący cookie.",
+    "analytics": "Analityka",
+    "analyticsText": "Google Analytics: jak odwiedzający korzystają ze strony.",
+    "marketing": "Reklama",
+    "marketingText": "Google Ads: pomiar i personalizacja reklam."
+  },
+  "legal": {
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "cookies": "Ustawienia cookie",
+    "close": "Zamknij"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Malina",
+      "word": "Maliny",
+      "title": "Mrożone maliny",
+      "subtitle": "Mrożone maliny w całej Europie.",
+      "about": "Energy Resource dostarcza mrożone maliny dla firm w całej Europie.",
+      "product": "Mrożone maliny",
+      "quality": "Malina jest delikatna. Dlatego odpowiedzialnie przygotowujemy każdą partię.",
+      "buyers": "Partie mrożonych malin po uzgodnieniu.",
+      "processors": "Mrożone maliny do Twojej produkcji.",
+      "order": "Zamów maliny",
+      "seo": {
+        "title": "Mrożone maliny w Europie | Energy Resource",
+        "description": "Dostawy mrożonych malin w całej Europie dla odbiorców, dystrybutorów i przetwórców. Opakowania i ilości dopasowane do potrzeb. Zamówienia: telefon, WhatsApp lub e-mail."
+      },
+      "alts": [
+        "Mrożone maliny w misce",
+        "Mrożone maliny, zbliżenie",
+        "Mrożone maliny, widok z góry",
+        "Mrożone maliny, szron na owocach",
+        "Mrożone maliny, warstwa owoców z góry"
+      ]
+    },
+    "cherry": {
+      "name": "Wiśnia",
+      "word": "Wiśnie",
+      "title": "Mrożone wiśnie",
+      "subtitle": "Mrożone wiśnie w całej Europie.",
+      "about": "Energy Resource dostarcza mrożone wiśnie dla firm w całej Europie.",
+      "product": "Mrożone wiśnie",
+      "quality": "Wiśnia jest delikatna. Dlatego odpowiedzialnie przygotowujemy każdą partię.",
+      "buyers": "Partie mrożonych wiśni po uzgodnieniu.",
+      "processors": "Mrożone wiśnie do Twojej produkcji.",
+      "order": "Zamów wiśnie",
+      "seo": {
+        "title": "Mrożone wiśnie · Dostawy w Europie | Energy Resource",
+        "description": "Mrożone wiśnie w całej Europie. Energy Resource dostarcza mrożone wiśnie dla firm w całej Europie. Zamówienia: telefon, WhatsApp lub e-mail."
+      },
+      "alts": [
+        "Mrożone wiśnie w misce",
+        "Mrożone wiśnie, zbliżenie",
+        "Mrożone wiśnie, widok z góry",
+        "Mrożone wiśnie, szron na owocach",
+        "Mrożone wiśnie, warstwa owoców z góry"
+      ]
+    },
+    "straw": {
+      "name": "Truskawka",
+      "word": "Truskawki",
+      "title": "Mrożone truskawki",
+      "subtitle": "Mrożone truskawki w całej Europie.",
+      "about": "Energy Resource dostarcza mrożone truskawki dla firm w całej Europie.",
+      "product": "Mrożone truskawki",
+      "quality": "Truskawka jest delikatna. Dlatego odpowiedzialnie przygotowujemy każdą partię.",
+      "buyers": "Partie mrożonych truskawek po uzgodnieniu.",
+      "processors": "Mrożone truskawki do Twojej produkcji.",
+      "order": "Zamów truskawki",
+      "seo": {
+        "title": "Mrożone truskawki · Dostawy w Europie | Energy Resource",
+        "description": "Mrożone truskawki w całej Europie. Energy Resource dostarcza mrożone truskawki dla firm w całej Europie. Zamówienia: telefon, WhatsApp lub e-mail."
+      },
+      "alts": [
+        "Mrożone truskawki w misce",
+        "Mrożone truskawki, zbliżenie",
+        "Mrożone truskawki, widok z góry",
+        "Mrożone truskawki, szron na owocach",
+        "Mrożone truskawki, warstwa owoców z góry"
+      ]
+    }
+  }
+}

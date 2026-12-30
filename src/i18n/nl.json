@@ -1,0 +1,132 @@
+{
+  "brand": "Energy Resource",
+  "tagline": "Levering in Europa",
+  "order": "Bestellen",
+  "pick": "Ons fruit",
+  "about": {
+    "label": "Wie we zijn"
+  },
+  "products": {
+    "label": "Producten",
+    "text": "Voor verwerking en levering op maat van uw wensen."
+  },
+  "quality": {
+    "label": "Kwaliteit",
+    "title": "Aandacht voor elke partij"
+  },
+  "partners": {
+    "label": "Samenwerking",
+    "title": "Met wie we werken",
+    "buyers": "Afnemers",
+    "distributors": "Distributeurs",
+    "distributorsText": "Verpakking en volume passend bij uw afzetkanalen.",
+    "processors": "Verwerkers"
+  },
+  "contacts": {
+    "label": "Contact",
+    "text": "Mail of bel ons. Voorwaarden en levering spreken we individueel af.",
+    "emailLabel": "E-mail voor bestellingen",
+    "write": "Schrijf ons",
+    "copy": "Adres kopiëren",
+    "copied": "Adres gekopieerd ✓",
+    "call": "Bel ons",
+    "whatsapp": "Stuur een WhatsApp",
+    "tip": "Vermeld in uw e-mail",
+    "tips": [
+      "Verpakking",
+      "Hoeveelheid",
+      "Plaats van levering"
+    ]
+  },
+  "cookies": {
+    "title": "Wij gebruiken cookies",
+    "text": "Noodzakelijke cookies laten de site werken. Analyse- en advertentiecookies alleen met uw toestemming.",
+    "accept": "Alles accepteren",
+    "reject": "Weigeren",
+    "settings": "Instellingen",
+    "save": "Keuze opslaan",
+    "necessary": "Noodzakelijk",
+    "necessaryText": "Onthouden uw taal en cookiekeuze.",
+    "analytics": "Analyse",
+    "analyticsText": "Google Analytics: hoe bezoekers de site gebruiken.",
+    "marketing": "Advertenties",
+    "marketingText": "Google Ads: meting en personalisatie van advertenties."
+  },
+  "legal": {
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "cookies": "Cookie-instellingen",
+    "close": "Sluiten"
+  },
+  "berries": {
+    "rasp": {
+      "name": "Frambozen",
+      "word": "Frambozen",
+      "title": "Diepvriesframbozen",
+      "subtitle": "Diepvriesframbozen in heel Europa.",
+      "about": "Energy Resource levert diepvriesframbozen aan bedrijven in heel Europa.",
+      "product": "Diepvriesframbozen",
+      "quality": "De framboos is kwetsbaar. Daarom bereiden we elke partij zorgvuldig voor.",
+      "buyers": "Partijen diepvriesframbozen in overleg.",
+      "processors": "Diepvriesframbozen voor uw productie.",
+      "order": "Bestel frambozen",
+      "seo": {
+        "title": "Diepvriesframbozen in Europa | Energy Resource",
+        "description": "Diepvriesframbozen in heel Europa voor afnemers, distributeurs en verwerkers. Verpakking en volume op maat. Bestel via telefoon, WhatsApp of e-mail."
+      },
+      "alts": [
+        "Diepvriesframbozen in een schaal",
+        "Diepvriesframbozen, close-up",
+        "Diepvriesframbozen, bovenaanzicht",
+        "Diepvriesframbozen, rijp op de vruchten",
+        "Diepvriesframbozen, laag vruchten van bovenaf"
+      ]
+    },
+    "cherry": {
+      "name": "Kersen",
+      "word": "Kersen",
+      "title": "Diepvrieskersen",
+      "subtitle": "Diepvrieskersen in heel Europa.",
+      "about": "Energy Resource levert diepvrieskersen aan bedrijven in heel Europa.",
+      "product": "Diepvrieskersen",
+      "quality": "De kers is kwetsbaar. Daarom bereiden we elke partij zorgvuldig voor.",
+      "buyers": "Partijen diepvrieskersen in overleg.",
+      "processors": "Diepvrieskersen voor uw productie.",
+      "order": "Bestel kersen",
+      "seo": {
+        "title": "Diepvrieskersen · Levering in Europa | Energy Resource",
+        "description": "Diepvrieskersen in heel Europa. Energy Resource levert diepvrieskersen aan bedrijven in heel Europa. Verpakking en volume op maat. Bestel via telefoon, WhatsApp of e-mail."
+      },
+      "alts": [
+        "Diepvrieskersen in een schaal",
+        "Diepvrieskersen, close-up",
+        "Diepvrieskersen, bovenaanzicht",
+        "Diepvrieskersen, rijp op de vruchten",
+        "Diepvrieskersen, laag vruchten van bovenaf"
+      ]
+    },
+    "straw": {
+      "name": "Aardbeien",
+      "word": "Aardbeien",
+      "title": "Diepvriesaardbeien",
+      "subtitle": "Diepvriesaardbeien in heel Europa.",
+      "about": "Energy Resource levert diepvriesaardbeien aan bedrijven in heel Europa.",
+      "product": "Diepvriesaardbeien",
+      "quality": "De aardbei is kwetsbaar. Daarom bereiden we elke partij zorgvuldig voor.",
+      "buyers": "Partijen diepvriesaardbeien in overleg.",
+      "processors": "Diepvriesaardbeien voor uw productie.",
+      "order": "Bestel aardbeien",
+      "seo": {
+        "title": "Diepvriesaardbeien · Levering in Europa | Energy Resource",
+        "description": "Diepvriesaardbeien in heel Europa. Energy Resource levert diepvriesaardbeien aan bedrijven in heel Europa. Bestel via telefoon, WhatsApp of e-mail."
+      },
+      "alts": [
+        "Diepvriesaardbeien in een schaal",
+        "Diepvriesaardbeien, close-up",
+        "Diepvriesaardbeien, bovenaanzicht",
+        "Diepvriesaardbeien, rijp op de vruchten",
+        "Diepvriesaardbeien, laag vruchten van bovenaf"
+      ]
+    }
+  }
+}
